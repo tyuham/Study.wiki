@@ -16,4 +16,4 @@
   * 용어 2-1
 #문서링크
 
-[test](https://github.com/tyuham/Study)
+[Study](https://github.com/tyuham/Study)
